@@ -1,0 +1,12 @@
+$ python kiem_tra.py
+ĐẠT      | số dư sau n tháng (đệ quy)
+ĐẠT      | số tháng để đạt mục tiêu (đệ quy)
+ĐẠT      | số dư không tăng thì dừng ngay, không đệ quy vô hạn
+ĐẠT      | cần hơn 600 tháng: báo lỗi, không RecursionError
+ĐẠT      | bảng số dư cuối mỗi năm (đệ quy)
+ĐẠT      | chạy thử main.py với các thao tác mẫu
+Kết quả: 6/6 mục đạt
+
+Kiểm tra bổ sung:
+150 bộ dữ liệu đối chiếu vòng lặp; đạt đúng tháng 600; quá 600; mục tiêu đã đạt với lãi 0; bảng 50 năm lãi 0: ĐẠT.
+AST: ba hàm tính toán không dùng vòng lặp/comprehension. EOF thoát sạch: ĐẠT.
